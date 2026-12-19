@@ -1,0 +1,8 @@
+Initial list      : ['Maths', 'Physics']
+After append      : ['Maths', 'Physics', 'Chemistry']
+After extend      : ['Maths', 'Physics', 'Chemistry', 'Biology', 'English']
+After insert at 1 : ['Maths', 'Computer Science', 'Physics', 'Chemistry', 'Biology', 'English']
+After remove      : ['Maths', 'Computer Science', 'Chemistry', 'Biology', 'English']
+Popped item       : English
+After pop         : ['Maths', 'Computer Science', 'Chemistry', 'Biology']
+After sort        : ['Biology', 'Chemistry', 'Computer Science', 'Maths']

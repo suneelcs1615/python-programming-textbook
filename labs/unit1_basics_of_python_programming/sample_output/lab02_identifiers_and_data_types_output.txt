@@ -1,0 +1,5 @@
+Course name      : Python Programming
+Number of students: 60
+Fee per student  : 1250.5
+Admissions open  : True
+Total fee collected: 75030.0

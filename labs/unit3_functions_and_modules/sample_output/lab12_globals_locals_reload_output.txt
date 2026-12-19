@@ -1,0 +1,8 @@
+Local names and values: {'x': 10, 'y': 20, 'total': 30}
+Is 'college' a local name? False
+Is 'college' a global name? True
+Selected globals: {'college': 'ABC College', 'year': 2024}
+
+First import : Version 1: Welcome
+Before reload: Version 1: Welcome
+After reload : Version 2: Welcome back, updated message!

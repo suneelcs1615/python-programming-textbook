@@ -1,0 +1,16 @@
+----- source.txt -----
+Python is simple
+Files store data
+Programs read and write
+Last line without newline
+----- destination.txt -----
+Last line without newline
+Programs read and write
+Files store data
+Python is simple
+
+----- destination_chars.txt -----
+enilwen tuohtiw enil tsaL
+etirw dna daer smargorP
+atad erots seliF
+elpmis si nohtyP

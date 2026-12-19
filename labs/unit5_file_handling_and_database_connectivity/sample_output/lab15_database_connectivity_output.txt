@@ -1,0 +1,22 @@
+(a) All students
+    (101, 'Asha', 'BCA', 88.5)
+    (102, 'Ravi', 'BSc', 72.0)
+    (103, 'Meena', 'BCA', 95.0)
+    (104, 'Kiran', 'BCom', 64.5)
+    (105, 'Divya', 'BSc', 81.0)
+
+(b) Students of BSc
+    102 - Ravi
+    105 - Divya
+
+(c) Students scoring above 80, highest first
+    Meena   95.0
+    Asha    88.5
+    Divya   81.0
+
+(d) Course-wise average marks
+    BCA    students=2  average=91.75
+    BCom   students=1  average=64.50
+    BSc    students=2  average=76.50
+
+Connection closed.

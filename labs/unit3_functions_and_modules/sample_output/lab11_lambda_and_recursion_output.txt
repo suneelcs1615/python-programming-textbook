@@ -1,0 +1,7 @@
+Square of 7      : 49
+Cube of 3        : 27
+Bigger of 12, 19 : 19
+Squares (map)    : [1, 4, 9, 16, 25, 36, 49, 64]
+Odd numbers      : [1, 3, 5, 7]
+Factorial of 6   : 720
+Sum of 1 to 10   : 55

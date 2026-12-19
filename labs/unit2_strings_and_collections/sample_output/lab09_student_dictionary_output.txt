@@ -1,0 +1,15 @@
+Student 102: {'name': 'Ravi', 'marks': 72}
+After changes: {101: {'name': 'Asha', 'marks': 88}, 102: {'name': 'Ravi', 'marks': 80}, 104: {'name': 'Kiran', 'marks': 65}}
+
+Keys:
+101 102 104 
+
+Values:
+{'name': 'Asha', 'marks': 88}
+{'name': 'Ravi', 'marks': 80}
+{'name': 'Kiran', 'marks': 65}
+
+Items:
+Roll 101: Asha scored 88
+Roll 102: Ravi scored 80
+Roll 104: Kiran scored 65

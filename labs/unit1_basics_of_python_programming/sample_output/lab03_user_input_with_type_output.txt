@@ -1,0 +1,10 @@
+Enter your name: Meena
+Enter your age: 19
+Enter your height in feet: 5.3
+Are you a student (yes/no)? yes
+
+--- Details entered ---
+Name       : Meena -> <class 'str'>
+Age        : 19 -> <class 'int'>
+Height     : 5.3 -> <class 'float'>
+Is student : True -> <class 'bool'>

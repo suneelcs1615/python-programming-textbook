@@ -1,0 +1,6 @@
+========================================
+   WELCOME TO PYTHON PROGRAMMING LAB
+========================================
+Hello, Student!
+Today we begin our first experiment.
+Python version is easy. This line continues on the same row.

@@ -1,0 +1,9 @@
+Enter a sentence: Python makes programming simple
+Upper case : PYTHON MAKES PROGRAMMING SIMPLE
+Lower case : python makes programming simple
+Title case : Python Makes Programming Simple
+Word to find: simple
+'simple' found at index 25
+Word to replace: simple
+New word: easy
+After replace: Python makes programming easy

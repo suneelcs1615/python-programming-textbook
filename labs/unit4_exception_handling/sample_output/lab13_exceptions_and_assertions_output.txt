@@ -1,0 +1,17 @@
+Case 1: valid input
+  Result = 5.0
+  [finally] attempt completed
+Case 2: division by zero
+  ZeroDivisionError: divisor cannot be zero
+  [finally] attempt completed
+Case 3: invalid text
+  ValueError: please enter numbers only
+  [finally] attempt completed
+
+Using raise:
+  accepted 5
+  rejected -2 -> negative numbers are not allowed
+
+Using assert:
+   90.0
+  AssertionError: marks must lie between 0 and total

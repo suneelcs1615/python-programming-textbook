@@ -1,0 +1,15 @@
+Name   : Kavya
+Age    : 19
+Course : BCA
+Slice [0:2] : ('Kavya', 19)
+Reversed    : ('BCA', 19, 'Kavya')
+Cannot modify a tuple -> 'tuple' object does not support item assignment
+
+Nested tuple: (('Kavya', 19, 'BCA'), ('Rahul', 20, 'BSc'), ('Sneha', 18, 'BCom'))
+Second student: ('Rahul', 20, 'BSc')
+Name of third student: Sneha
+
+All students:
+Kavya   19   BCA
+Rahul   20   BSc
+Sneha   18   BCom

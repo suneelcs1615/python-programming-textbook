@@ -1,0 +1,4 @@
+Enter a string: Programming in Python is fun
+Reversed string : nuf si nohtyP ni gnimmargorP
+Number of vowels: 7
+Number of words : 5
